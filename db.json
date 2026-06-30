@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "fullName": "John Doe",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "createdAt": "2026-02-17T10:00:00Z"
+    },
+    {
+      "username": "sarji",
+      "email": "moosasarjid77@gmail.com",
+      "password": "sarji123",
+      "fullName": "moosa",
+      "avatar": "https://i.pravatar.cc/150",
+      "createdAt": "2026-06-24T07:36:29.578Z",
+      "id": "MBGYTSK-bYU"
+    },
+    {
+      "username": "shibbu",
+      "email": "fathimashibila356@gamil.com",
+      "password": "shibbu123",
+      "fullName": "fathima shibila",
+      "avatar": "https://i.pravatar.cc/150",
+      "createdAt": "2026-06-30T06:43:09.431Z",
+      "id": "Tj7LnkUKNWk"
+    },
+    {
+      "username": "shibila",
+      "email": "fathimashibila356@gamil.com",
+      "password": "shibbu123",
+      "fullName": "fathima shibila",
+      "avatar": "https://i.pravatar.cc/150",
+      "createdAt": "2026-06-30T08:14:59.603Z",
+      "id": "INhJ6seYuVk"
+    },
+    {
+      "username": "nisam",
+      "email": "nisam123@gmail.com",
+      "password": "nisam123",
+      "fullName": "nisam",
+      "avatar": "https://i.pravatar.cc/150",
+      "createdAt": "2026-06-30T08:16:07.530Z",
+      "id": "N5xwwOzRuXk"
+    }
+  ]
+}
